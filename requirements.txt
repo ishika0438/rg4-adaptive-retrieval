@@ -1,0 +1,13 @@
+# Lower bounds only. After your first successful run, replace with exact
+# versions:  pip freeze > requirements.lock.txt   (commit the lock file)
+numpy>=1.24
+pandas>=2.0
+pyyaml>=6.0
+tqdm>=4.65
+scikit-learn>=1.3
+pytest>=7.4
+# add when you reach the real pipeline:
+# torch
+# transformers
+# elasticsearch   (only if you follow Adaptive-RAG's retriever setup)
+# wandb

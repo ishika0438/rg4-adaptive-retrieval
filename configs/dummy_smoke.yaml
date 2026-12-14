@@ -1,0 +1,6 @@
+# Smoke test: no model, no index. Proves the logging pipeline works.
+name: dummy_smoke
+strategy: dummy
+dataset_path: data/sample/sample.jsonl
+dataset_name: sample
+output_root: results/scratch

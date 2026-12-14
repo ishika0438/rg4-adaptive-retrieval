@@ -1,0 +1,11 @@
+# Copy this file once per (baseline, dataset). Do not edit after a reported run;
+# make a new file instead so results stay traceable to a config.
+name: adaptive_rag_hotpotqa       # becomes the results folder name
+strategy: adaptive_rag            # no_retrieval | single_step | multi_step | adaptive_rag
+dataset_name: hotpotqa
+dataset_path: data/processed/hotpotqa_test.jsonl   # produced by scripts/download_data.sh
+output_root: results/baselines
+# fixed protocol: keep identical across every strategy
+generator: TODO_model_name        # same generator for ALL methods
+retriever: TODO_retriever         # same retriever for ALL methods
+decoding: {temperature: 0.0, max_new_tokens: 32}
