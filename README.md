@@ -39,13 +39,7 @@ Same generator, retriever, hardware and decoding settings for every method.
 Adaptive-RAG's released splits are used unchanged. Test set is used once for final numbers;
 λ is tuned on validation data only.
 
-## Baseline checklist (Weeks 3-5)
 
-- [ ] Data downloaded, `DATA_CARD.md` complete
-- [ ] No-retrieval / single-step / multi-step reference runs
-- [ ] Adaptive-RAG reproduced within ±2% (3 seeds)
-- [ ] Second published baseline reproduced within ±2% (3 seeds)
-- [ ] `results/REPRODUCTION.md` filled, tag `v0.1-baselines`
 
 ## Layout
 
